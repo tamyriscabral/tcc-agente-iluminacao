@@ -1,2 +1,5 @@
+from src.llm import gerar_resposta
+
+
 def processar_mensagem(mensagem: str) -> str:
-    return f"Agente recebeu: {mensagem}"
+    return gerar_resposta(mensagem)
