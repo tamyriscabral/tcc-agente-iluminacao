@@ -1,6 +1,17 @@
-
+# Variáveis de ambiente e chaves
 .env
+.env.*
+
+# Dados do projeto
+data/
+*.csv
+*.xlsx
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 venv/
+
+# IDE
+.vscode/
